@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FocusFlow</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>🎯 FocusFlow</h1>
+            <p>Your productivity companion</p>
+        </header>
+
+        <!-- Timer Section -->
+        <section class="timer-section">
+            <h2 id="timerMode">Focus Timer</h2>
+
+            <div id="timer">25:00</div>
+
+            <div class="timer-buttons">
+                <button id="startBtn">▶ Start</button>
+                <button id="pauseBtn">⏸ Pause</button>
+                <button id="resetBtn">↻ Reset</button>
+            </div>
+
+            <button id="breakBtn">☕ Take a Break</button>
+
+            <button id="completeBtn">
+                ✅ Project Completed
+            </button>
+        </section>
+
+        <!-- Task Section -->
+        <section class="task-section">
+            <h2>📝 Daily Tasks</h2>
+
+            <div class="task-input">
+                <input type="text" id="taskInput"
+                    placeholder="Enter a task...">
+
+                <button id="addTaskBtn">+</button>
+            </div>
+
+            <ul id="taskList"></ul>
+        </section>
+
+        <!-- Notes Section -->
+        <section class="notes-section">
+            <h2>📒 Quick Notes</h2>
+
+            <textarea id="notes"
+                placeholder="Write your notes here..."></textarea>
+
+            <button id="saveNotesBtn">💾 Save Notes</button>
+
+            <div class="export-buttons">
+                <button id="exportTxtBtn">📄 TXT</button>
+                <button id="exportPdfBtn">📑 PDF</button>
+            </div>
+
+            <p id="notesStatus"></p>
+        </section>
+        <!-- Website Blocker -->
+<section class="blocker-section">
+
+    <h2>🔒 Website Blocker</h2>
+
+    <div class="blocker-input">
+
+        <input
+            type="text"
+            id="websiteInput"
+            placeholder="example.com"
+        >
+
+        <button id="addWebsiteBtn">+</button>
+
+    </div>
+
+    <p id="blockerStatus"></p>
+
+    <ul id="blockedWebsiteList"></ul>
+
+</section>
+
+        <!-- Statistics Section -->
+        <section class="stats-section">
+            <h2>📊 Statistics</h2>
+
+            <div class="stats">
+                <div class="stat-card">
+                    <h3 id="sessionCount">0</h3>
+                    <p>Sessions</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3 id="focusTime">0</h3>
+                    <p>Minutes</p>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <script src="popup.js"></script>
+</body>
+</html>

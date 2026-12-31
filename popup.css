@@ -1,0 +1,277 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 380px;
+    font-family: Arial, sans-serif;
+    background: #0f172a;
+    color: white;
+}
+
+.container {
+    padding: 18px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+header h1 {
+    font-size: 30px;
+    color: #a78bfa;
+}
+
+header p {
+    color: #94a3b8;
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+section {
+    background: #1e293b;
+    padding: 16px;
+    border-radius: 14px;
+    margin-bottom: 15px;
+}
+
+h2 {
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.timer-section {
+    text-align: center;
+}
+
+#timer {
+    font-size: 56px;
+    font-weight: bold;
+    color: #a78bfa;
+    margin: 15px 0;
+}
+
+.timer-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+}
+
+button {
+    border: none;
+    padding: 10px 14px;
+    border-radius: 8px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    opacity: 0.85;
+    transform: translateY(-2px);
+}
+
+#startBtn {
+    background: #16a34a;
+}
+
+#pauseBtn {
+    background: #d97706;
+}
+
+#resetBtn {
+    background: #dc2626;
+}
+
+.task-input {
+    display: flex;
+    gap: 8px;
+}
+
+input, textarea {
+    background: #0f172a;
+    color: white;
+    border: 1px solid #475569;
+    border-radius: 8px;
+    padding: 10px;
+    outline: none;
+}
+
+input:focus, textarea:focus {
+    border-color: #a78bfa;
+}
+
+#taskInput {
+    flex: 1;
+    min-width: 0;
+}
+
+#addTaskBtn {
+    background: #7c3aed;
+    font-size: 20px;
+}
+
+#taskList {
+    list-style: none;
+    margin-top: 10px;
+}
+
+#taskList li {
+    background: #334155;
+    padding: 10px;
+    border-radius: 8px;
+    margin-top: 8px;
+}
+
+textarea {
+    width: 100%;
+    height: 75px;
+    resize: vertical;
+    font-family: inherit;
+}
+
+#saveNotesBtn {
+    width: 100%;
+    margin-top: 8px;
+    background: #7c3aed;
+}
+
+.stats {
+    display: flex;
+    gap: 10px;
+}
+
+.stat-card {
+    flex: 1;
+    background: #334155;
+    text-align: center;
+    padding: 12px;
+    border-radius: 10px;
+}
+
+.stat-card h3 {
+    color: #a78bfa;
+    font-size: 25px;
+}
+
+.stat-card p {
+    color: #cbd5e1;
+    font-size: 12px;
+}
+#taskList li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+#taskList li span {
+    flex: 1;
+    overflow-wrap: anywhere;
+}
+
+#taskList li input {
+    width: 16px;
+    height: 16px;
+    cursor: pointer;
+}
+
+#taskList li button {
+    padding: 6px 10px;
+}
+#breakBtn {
+    background: #0ea5e9;
+    width: 100%;
+    margin-top: 12px;
+}
+
+#breakBtn:hover {
+    background: #0284c7;
+}
+.timer-buttons button {
+    flex: 1;
+}
+
+#completeBtn {
+    background: #16a34a;
+    width: 100%;
+    margin-top: 10px;
+}
+
+#completeBtn:hover {
+    background: #15803d;
+}
+
+.export-buttons {
+    display: flex;
+    gap: 8px;
+    margin-top: 10px;
+}
+
+.export-buttons button {
+    flex: 1;
+}
+
+#exportTxtBtn {
+    background: #0284c7;
+}
+
+#exportPdfBtn {
+    background: #dc2626;
+}
+
+#notesStatus {
+    font-size: 12px;
+    color: #86efac;
+    margin-top: 8px;
+    text-align: center;
+}
+.blocker-input {
+    display: flex;
+    gap: 8px;
+}
+
+#websiteInput {
+    flex: 1;
+    min-width: 0;
+}
+
+#addWebsiteBtn {
+    background: #7c3aed;
+    font-size: 20px;
+}
+
+#blockedWebsiteList {
+    list-style: none;
+    margin-top: 10px;
+}
+
+#blockedWebsiteList li {
+    background: #334155;
+    padding: 10px;
+    border-radius: 8px;
+    margin-top: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+#blockedWebsiteList li span {
+    flex: 1;
+    overflow-wrap: anywhere;
+}
+
+#blockedWebsiteList li button {
+    background: #dc2626;
+    padding: 6px 10px;
+}
+
+#blockerStatus {
+    color: #86efac;
+    font-size: 12px;
+    margin-top: 8px;
+}
